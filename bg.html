@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <link rel="stylesheet" href="bg.css">
+    
+</head>
+
+<body>
+    <div>
+        <button class="btn">Click Me !</button>
+    </div>
+</body>
+<script >
+        const btn = document.querySelector('.btn');
+        btn.addEventListener('click', () => {
+            document.body.style.backgroundColor = generateRandomColor();
+        })
+
+        function generateRandomColor() {
+            let randomColor = '#' + Math.floor(Math.random() * 16777215).toString(16);
+            return randomColor;
+        }
+
+        function generateRandomColor() {
+            let randomColor = 'rgb(' + Math.round(Math.random() * 255) +
+                ',' + Math.round(Math.random() * 255) + ',' + Math.round(Math.random() * 255) + ')';
+            return randomColor;
+        }
+
+    </script>
+</html>
